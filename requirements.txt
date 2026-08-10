@@ -1,0 +1,8 @@
+streamlit
+mysql-connector-python
+pillow
+twilio
+torch
+torchvision
+opencv-python-headless
+pytesseract
